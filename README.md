@@ -4,7 +4,7 @@
 
 ## Work experience
 
-<img src="./assets/career.svg" width="100%" alt="Joined PolarisGrids as SDE 1 in August 2022, promoted to SDE 2 in April 2026">
+<img src="./assets/career.svg" width="100%" alt="Joined PolarisGrids as SDE Trainee on 8 August 2022, SDE 1 in February 2023, SDE 2 in April 2026">
 
 ## Tech stack
 
