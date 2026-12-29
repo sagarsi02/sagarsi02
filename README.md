@@ -6,7 +6,7 @@
 
 - **PolarisGrids (formerly known as Grampower) Private Limited**
 
-<img src="./assets/career.svg" width="100%" alt="Joined PolarisGrids as SDE Trainee on 8 August 2022, SDE 1 in February 2023, SDE 2 in April 2026">
+<img src="./assets/career.svg" width="100%" alt="Joined Grampower as SDE Trainee on 8 August 2022, SDE 1 in February 2023, SDE 2 since April 2026, working till now">
 
 ## Tech stack
 
